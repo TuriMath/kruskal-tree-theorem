@@ -2,3 +2,4 @@
 import Theorems.KruskalTree.A
 import Theorems.KruskalTree.B
 import Theorems.KruskalTree.Equiv
+import Theorems.KruskalTree.Proof
