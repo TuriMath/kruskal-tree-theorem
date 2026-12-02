@@ -1,0 +1,14 @@
+{
+  "slug": "KruskalTree",
+  "issue": "TuriMath/kruskal-tree-theorem#1",
+  "tier": 3,
+  "source": "Kruskal 1960; Wikipedia 'Kruskal's tree theorem', labeled version (Lean 1000+ list)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Set.PartiallyWellOrderedOn.partiallyWellOrderedOn_sublistForall₂ (Higman)", "Set.PartiallyWellOrderedOn.exists_min_bad_of_exists_bad", "Set.PartiallyWellOrderedOn.iff_forall_not_isBadSeq", "WellQuasiOrdered.exists_monotone_subseq", "List.SublistForall₂", "List.sizeOf_lt_of_mem"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved statement B (address trees) by Nash-Williams minimal bad sequence on Embeds (reflexive+transitive, glue and lift lemmas proved by hand on addresses), Higman from Mathlib; statement A follows by the locked equiv. Hardest part: the glue lemma building the address map from a SublistForall₂ witness."
+}
