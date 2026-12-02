@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+ae53119540d8b3b48fe2a44f590b2ec46049a1b7c3bdec7352efc7a5edaeee6b  Theorems/KruskalTree/A.lean
+28351c9a85f44a8afe71a3f9d951c018269056e14aa8869a8ef658bb929f4fef  Theorems/KruskalTree/B.lean
+69971d18f1524af37a83c85b7e80b2b1ef02d24e0d91206c15fcfc86e751a731  Theorems/KruskalTree/Equiv.lean
